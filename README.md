@@ -105,6 +105,8 @@ IPage<User> page = pager.fetchPageBySqlFile(pageRequest, Path.of("sql", "user", 
 ### Queries backed by SQL files (`jdbc.query`)
 
 Two-way SQL files are parsed with uroboroSQL and executed through the jOOQ `DSLContext`.
+Expressions in the SQL files, such as `/*IF ...*/` conditions, are written in
+[Spring Expression Language (SpEL)](https://docs.spring.io/spring-framework/reference/core/expressions.html).
 
 ```java
 ISqlFileSelect select = new SqlFileSelect(dslContext, Path.of("sql", "user", "select.sql"))
@@ -209,6 +211,6 @@ The main ones are:
 - [generics-resolver](https://github.com/xvik/generics-resolver)
 - [jOOQ](https://www.jooq.org/) / [jOOλ](https://github.com/jOOQ/jOOL)
 - [Lombok](https://projectlombok.org/) (compile time only)
-- [OGNL](https://github.com/orphan-oss/ognl)
 - [SLF4J](https://www.slf4j.org/)
+- [Spring Expression Language (SpEL)](https://docs.spring.io/spring-framework/reference/core/expressions.html)
 - [uroboroSQL](https://future-architect.github.io/uroborosql-doc/)

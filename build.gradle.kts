@@ -62,8 +62,8 @@ dependencies {
     api(libs.generics.resolver)
     api(libs.jool)
     api(libs.jooq)
-    api(libs.ognl)
     api(libs.slf4j.api)
+    api(libs.spring.expression)
     api(libs.uroborosql)
 
     // コンパイル時にのみ必要なライブラリ

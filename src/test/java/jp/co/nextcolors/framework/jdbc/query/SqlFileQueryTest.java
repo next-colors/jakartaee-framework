@@ -53,7 +53,7 @@ import jp.co.future.uroborosql.UroboroSQL;
 import jp.co.future.uroborosql.UroboroSQL.UroboroSQLBuilder;
 import jp.co.future.uroborosql.context.ExecutionContext;
 import jp.co.future.uroborosql.dialect.DefaultDialect;
-import jp.co.future.uroborosql.expr.ognl.OgnlExpressionParser;
+import jp.co.future.uroborosql.expr.spel.SpelExpressionParser;
 
 import lombok.SneakyThrows;
 
@@ -83,7 +83,7 @@ class SqlFileQueryTest {
     private DefaultDialect dialect;
 
     @Mock(answer = Answers.CALLS_REAL_METHODS)
-    private OgnlExpressionParser expressionParser;
+    private SpelExpressionParser expressionParser;
 
     /**
      * {@link SqlFileQuery#SqlFileQuery(DSLContext, Path, Map)} のテストです。
