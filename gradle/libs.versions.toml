@@ -29,5 +29,5 @@ mockito-junit-jupiter = { group = "org.mockito", name = "mockito-junit-jupiter",
 mockneat = { group = "net.andreinc", name = "mockneat", version = "0.4.8" }
 ninja-squad-dbsetup = { group = "com.ninja-squad", name = "DbSetup", version = "2.1.0" }
 slf4j-api = { group = "org.slf4j", name = "slf4j-api", version = "2.0.20" }
-spring-expression = { group = "org.springframework", name = "spring-expression", version = "7.1.0" }
+spring-expression = { group = "org.springframework", name = "spring-expression", version = "7.1.1" }
 uroborosql = { group = "jp.co.future", name = "uroborosql", version = "1.0.12" }
